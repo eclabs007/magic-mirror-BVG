@@ -1,0 +1,38 @@
+.busWrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 420px;
+}
+
+.busCol {
+  width: 48%;
+  text-align: left;
+}
+
+.busHeader {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  border-bottom: 1px solid #444;
+  padding-bottom: 4px;
+}
+
+.busCol div {
+  font-size: 20px;
+  margin: 6px 0;
+}
+
+.urgent {
+  color: #ff4444;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.delayed {
+  color: #ffaa00;
+}
+
+.cancelled {
+  color: #777;
+  text-decoration: line-through;
+}
